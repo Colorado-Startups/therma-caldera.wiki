@@ -47,3 +47,12 @@ flowchart LR
 | `P3` | `Ideas` | [`#5`](https://github.com/Colorado-Startups/therma-mesa/issues/5), [`#6`](https://github.com/Colorado-Startups/therma-mesa/issues/6) | Test `/mcp` in desktop AI apps; add local startup events & investors |
 | `P0`/`P1` | `Done` | [`#7`](https://github.com/Colorado-Startups/therma-mesa/issues/7) / [`#8`](https://github.com/Colorado-Startups/therma-mesa/pull/8) / [`#10`](https://github.com/Colorado-Startups/therma-mesa/pull/10) / [`#11`](https://github.com/Colorado-Startups/therma-mesa/pull/11) / [`#1`](https://github.com/Colorado-Startups/therma-mesa/issues/1) | Live `thermamesa.co` launch + 7-road `71 sq mi` sync + Wave 3A OSS parity |
 | Board | Live | [`Project #26`](https://github.com/orgs/Colorado-Startups/projects/26) | Complete prioritized backlog |
+
+## 🤝 Attribution & Region Games Sync
+
+> Built jointly by Colorado Startups and Colorado Compute.
+
+| Metric | State | Tracker |
+| --- | --- | --- |
+| Region Games Hub | `Therma Mesa` ranked live #1 to #6 on `coloradostartups.org` (`website#234`, `ce462ef`) | [`Project #26`](https://github.com/orgs/Colorado-Startups/projects/26) |
+| Co-Brand & Site | `thermamesa.co` synchronized with `/regions/therma-mesa/` | [Issues](https://github.com/Colorado-Startups/therma-mesa/issues) |
