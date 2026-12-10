@@ -1,62 +1,48 @@
-# 🔥 Therma Mesa Wiki
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.2/dist/crests/therma-mesa-512.png" alt="Therma Mesa crest: a sky brachiosaur" width="96">
+
+# Therma Mesa Wiki
 
 ```mermaid
 flowchart LR
-  DUR["Durango and Florida Mesa"] --> GEO["Geothermal and solar"]
-  DUR --> PROP["Propulsion hardware"]
-  DUR --> RAI["Rural software, AI, and venture capital"]
-  GEO --> DOM["thermamesa.co"]
-  PROP --> DOM
-  RAI --> DOM
-  classDef hub fill:#FFF7ED,stroke:#EA580C,color:#7C2D12
-  classDef work fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
-  classDef live fill:#ECFDF5,stroke:#059669,color:#065F46
-  class DUR hub
-  class GEO,PROP,RAI work
-  class DOM live
+  DUR["Durango, Bayfield, Pagosa Springs<br/>Florida Mesa & San Juan Basin"] --> ASTRO["Astro 7 static site<br/>+ Worker /mcp"]
+  CS["coloradostartups.org<br/>daily sync-cs-data issue check"] -.-> DUR
+  ASTRO --> DOM["thermamesa.co (Wave 4F)"]
+  DOM --> NET["#5 of 6 Colorado Startups Places"]
 ```
 
-## 📊 KPIs
+[![Colorado 6-region map](https://coloradostartups.org/maps/colorado.svg)](https://coloradostartups.org/regions/)
 
-| Metric | State |
-| --- | --- |
-| Role | Durango and Southwest Colorado |
-| Focus | Geothermal energy, solar, rural software and AI, propulsion hardware |
-| Landforms | Florida Mesa, Animas Valley, San Juan Basin |
-| Live domain | `https://thermamesa.co` |
-| Naming effect | Replaces Outdoor Mesa; 6 regions keep 6 distinct landforms |
+## 📊 KPIs & Rank (`#5 of 6`)
 
-## 🧭 Architecture and Anchors
+| Metric | Value | Source |
+|---|---|---|
+| Target Domain | `https://thermamesa.co` (Wave 4F Astro 7 + Worker deploy) | Brand Decision `#125` |
+| Place Loop Cities | Durango, Bayfield (`148 sq mi`, `1.56x` SV) | `website/data/geo` |
+| Brand Towns | Durango, Pagosa Springs (`Florida Mesa and the San Juan Basin`) | Brand `v5.0.0-rc.2` |
+| Baseline 4-Way Tally | `2` Startups · `2` Investors · `0` Events · `4` Resources (`8` total) | `coloradostartups.org` |
+| Naming Effect | Supersedes `outdoor-mesa`; 6 regions keep 6 distinct landforms | Decision `#125` |
+
+## 🧭 Architecture & Anchors
 
 | Group | Verified anchors |
-| --- | --- |
-| Energy and propulsion | Florida Mesa Enhanced Geothermal Project, SIMCOE LLC; Bront Energy; Pagosa Springs Geothermal Heating District; King Energy; Agile Space Industries |
-| Rural software, AI, and capital | SCAPE; Howdy Partners; AI Institute at Fort Lewis College; Center for Rural AI |
+|---|---|
+| Energy & propulsion | Florida Mesa Enhanced Geothermal Project (SIMCOE LLC); Bront Energy; Pagosa Springs Geothermal Heating District; King Energy; Agile Space Industries |
+| Rural software, AI & capital | SCAPE; Howdy Partners; AI Institute at Fort Lewis College; Center for Rural AI |
 
 ## 🔒 DNS and Security Posture
 
 | Control | State |
-| --- | --- |
-| Cost | `$0` Free Cloudflare zone |
-| Mail lockdown | Null MX `0 .`, SPF `-all`, strict DMARC `sp=reject; adkim=s; aspf=s;` |
-| Null DKIM | `*._domainkey` live |
-| Transport | HTTPS on, TLS 1.2+, `www` 301, RUM off |
-| Registrar | `email_verified: true` |
-| DNSSEC | `pending`; automatic DS in 1 to 2 days |
+|---|---|
+| Cost | `$0` Free Cloudflare zone (`www` 301, HTTPS, TLS 1.2+, RUM off) |
+| Mail lockdown | Null MX `0 .`, SPF `-all`, strict DMARC `sp=reject; adkim=s; aspf=s;`, Null DKIM `*._domainkey` |
+| Registrar / DNSSEC | `email_verified: true`; DNSSEC pending auto-DS |
 
-## 🎯 Priority-Ordered Issues and Project Board
+## 🎯 Issues & Project Board (`#26`)
 
-| Priority | Item | Work |
-| --- | --- | --- |
-| `Done/P1` | `#1` | Rename and hardening |
-| `Next/P1` | scaffold | Astro site, map, claims register, keeper MCP |
+| Priority | Item | State |
+|---|---|---|
+| `In Progress` | `#7` | Wave 4F `thermamesa.co` Astro 7 & `/mcp` deploy + issue-handoff `sync-cs-data.yml` & `**/*.json` CI filter |
+| `Done` | `#8` | Wave 3-A 21-file OSS/CI parity + `main: required checks` ruleset (`29156010`) |
 | `Next/P2` | `#2` | Confirm auto-DNSSEC active |
-| `Ideas/P2` | deploy | Workers Builds deploy with RUM off |
-
-## 🔗 Quick Links
-
-| Destination | Link |
-| --- | --- |
-| Project `#26` | https://github.com/orgs/Colorado-Startups/projects/26 |
-| Repository | https://github.com/Colorado-Startups/therma-mesa |
-| Live domain | https://thermamesa.co |
+| `Done` | `#1` | Rename (`outdoor-mesa` -> `therma-mesa`) & mail/DNS hardening |
+| Board | [`Project #26`](https://github.com/orgs/Colorado-Startups/projects/26) | Complete history & backlog |
