@@ -64,8 +64,9 @@ Features and improvements live on [Project Board #26](https://github.com/orgs/Co
 | Order | Priority | State | Issue | Scope |
 | ---: | :---: | --- | --- | --- |
 | `1` | `P1` | `Open` | [`#12`](https://github.com/Colorado-Startups/therma-mesa/issues/12) | Clean internal Decision #125 caption note & inspect hidden empty anchor |
-| `2` | `P3` | `Open` | [`#15`](https://github.com/Colorado-Startups/therma-mesa/issues/15) | Sync `SUPPORT.md` (and `AGENTS.md` pending owner approval) with `Ignacio` core city |
-| `3` | `P0` to `P3` | `Closed` | [Closed issues](https://github.com/Colorado-Startups/therma-mesa/issues?q=is%3Aissue+is%3Aclosed) | Completed fixes: [`#13`](https://github.com/Colorado-Startups/therma-mesa/issues/13) (PR `#14`), [`#2`](https://github.com/Colorado-Startups/therma-mesa/issues/2) (DNSSEC), [`#7`](https://github.com/Colorado-Startups/therma-mesa/issues/7) (Launch), [`#1`](https://github.com/Colorado-Startups/therma-mesa/issues/1) (Rename); features `#3` to `#6` moved to Board `#26` |
+| `2` | `P1` | `Open` | [`#16`](https://github.com/Colorado-Startups/therma-mesa/issues/16) | Resolve `3` moderate `css-what` Dependabot alerts (`#1`, `#2`, `#3`) in `package-lock.json` |
+| `3` | `P3` | `Open` | [`#15`](https://github.com/Colorado-Startups/therma-mesa/issues/15) | Sync `SUPPORT.md` (and `AGENTS.md` pending owner approval) with `Ignacio` core city |
+| `4` | `P0` to `P3` | `Closed` | [Closed issues](https://github.com/Colorado-Startups/therma-mesa/issues?q=is%3Aissue+is%3Aclosed) | Completed fixes: [`#13`](https://github.com/Colorado-Startups/therma-mesa/issues/13) (PR `#14`), [`#2`](https://github.com/Colorado-Startups/therma-mesa/issues/2) (DNSSEC), [`#7`](https://github.com/Colorado-Startups/therma-mesa/issues/7) (Launch), [`#1`](https://github.com/Colorado-Startups/therma-mesa/issues/1) (Rename); features `#3` to `#6` moved to Board `#26` |
 
 ## 🤝 Attribution & Canonical Links
 
