@@ -52,10 +52,10 @@ Features and improvements live on [Project Board #26](https://github.com/orgs/Co
 | `3` | `P2` | `Next` | Corridor Map QA | Verify `98 sq mi` corridor landmarks and Durango, Bayfield, Ignacio map pins |
 | `4` | `P3` | `Ideas` | Upstream Counts | Add Southwest Colorado startup events and investor records upstream |
 | `5` | `P3` | `Ideas` | MCP Client Recipes | Expand `thermamesa.co/mcp` client testing and founder prompt recipes |
-| `6` | `P1` | `Done` | [`PR #14`](https://github.com/Colorado-Startups/therma-mesa/pull/14) | Sync `98 sq mi` (`1.03x` SV, `8` roads, `Durango, Bayfield, Ignacio`) loop from `website#260` |
-| `7` | `P1` | `Done` | Region Games Live | Live scoring (`#1` to `#6`) & joint Colorado Compute attribution (`website#234`) |
-| `8` | `P1` | `Done` | [`PR #11`](https://github.com/Colorado-Startups/therma-mesa/pull/11) | Sync `71 sq mi` loop and `7` corridors from `website#224` |
-| `9` | `P0` | `Done` | [`PR #10`](https://github.com/Colorado-Startups/therma-mesa/pull/10) | Launch Astro 7 site, `10`-tool `/mcp` Worker, and daily issue-handoff CI on `thermamesa.co` |
+| `6` | `P0` | `Done` | [`PR #10`](https://github.com/Colorado-Startups/therma-mesa/pull/10) | Launch Astro 7 site, `10`-tool `/mcp` Worker, and daily issue-handoff CI on `thermamesa.co` |
+| `7` | `P1` | `Done` | [`PR #14`](https://github.com/Colorado-Startups/therma-mesa/pull/14) | Sync `98 sq mi` (`1.03x` SV, `8` roads, `Durango, Bayfield, Ignacio`) loop from `website#260` |
+| `8` | `P1` | `Done` | Region Games Live | Live scoring (`#1` to `#6`) & joint Colorado Compute attribution (`website#234`) |
+| `9` | `P1` | `Done` | [`PR #11`](https://github.com/Colorado-Startups/therma-mesa/pull/11) | Sync `71 sq mi` loop and `7` corridors from `website#224` |
 | `10` | `P1` | `Done` | [`PR #8`](https://github.com/Colorado-Startups/therma-mesa/pull/8) | Wave 3A OSS parity, `ci / ci-ok` + DCO checks, and `sync-cs-data.yml` |
 | `11` | `P1` | `Done` | [`#1`](https://github.com/Colorado-Startups/therma-mesa/issues/1) | Rename `outdoor-mesa` to `therma-mesa` and harden Cloudflare zone |
 
@@ -66,7 +66,7 @@ Features and improvements live on [Project Board #26](https://github.com/orgs/Co
 | `1` | `P1` | `Open` | [`#12`](https://github.com/Colorado-Startups/therma-mesa/issues/12) | Clean internal Decision #125 caption note & inspect hidden empty anchor |
 | `2` | `P1` | `Open` | [`#16`](https://github.com/Colorado-Startups/therma-mesa/issues/16) | Resolve `3` moderate `css-what` Dependabot alerts (`#1`, `#2`, `#3`) in `package-lock.json` |
 | `3` | `P3` | `Open` | [`#15`](https://github.com/Colorado-Startups/therma-mesa/issues/15) | Sync `SUPPORT.md` (and `AGENTS.md` pending owner approval) with `Ignacio` core city |
-| `4` | `P0` to `P3` | `Closed` | [Closed issues](https://github.com/Colorado-Startups/therma-mesa/issues?q=is%3Aissue+is%3Aclosed) | Completed fixes: [`#13`](https://github.com/Colorado-Startups/therma-mesa/issues/13) (PR `#14`), [`#2`](https://github.com/Colorado-Startups/therma-mesa/issues/2) (DNSSEC), [`#7`](https://github.com/Colorado-Startups/therma-mesa/issues/7) (Launch), [`#1`](https://github.com/Colorado-Startups/therma-mesa/issues/1) (Rename); features `#3` to `#6` moved to Board `#26` |
+| `4` | `P0` to `P2` | `Closed` | [Closed issues](https://github.com/Colorado-Startups/therma-mesa/issues?q=is%3Aissue+is%3Aclosed) | Completed fixes: [`#13`](https://github.com/Colorado-Startups/therma-mesa/issues/13) (PR `#14`), [`#2`](https://github.com/Colorado-Startups/therma-mesa/issues/2) (DNSSEC), [`#7`](https://github.com/Colorado-Startups/therma-mesa/issues/7) (Launch), [`#1`](https://github.com/Colorado-Startups/therma-mesa/issues/1) (Rename) |
 
 ## 🤝 Attribution & Canonical Links
 
