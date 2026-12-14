@@ -8,19 +8,19 @@ flowchart LR
   COR["Durango, Bayfield, Ignacio<br/>Florida Mesa, San Juan Basin & Pagosa Springs"] --> ASTRO["Astro 7 Static Site<br/>+ Worker /mcp (10 Tools)"]
   CS["coloradostartups.org<br/>daily sync-cs-data.yml"] -.-> COR
   ASTRO --> DOM["thermamesa.co<br/>HTTP/2 200 (DNSSEC Active)"]
-  DOM --> RANK["#5 of 6 Colorado Startups Regions<br/>98 sq mi (1.03x Silicon Valley)"]
+  DOM --> RANK["#6 of 6 Colorado Startups Regions<br/>98 sq mi (1.03x Silicon Valley)"]
 ```
 
 [![Map of Therma Mesa](https://coloradostartups.org/maps/therma-mesa.svg?v=98-sq-mi)](https://coloradostartups.org/regions/therma-mesa/)
 
-## 📊 KPIs & Live Rank (`#5 of 6`)
+## 📊 KPIs & Live Rank (`#6 of 6`)
 
 | Metric | Value | Source |
 | --- | --- | --- |
 | Live Domain | [`https://thermamesa.co`](https://thermamesa.co) (`HTTP/2 200`, `0` `noindex`) | Cloudflare Worker |
 | Footprint & Loop | `98 sq mi` (`1.03x` SV, `21.8 mi` span, `8` roads, `319` vertices: `Florida Rd`, `CR 234`, `US-160`, `CR 526 and CR 523`, `CR 334`, `CO-151 and CO-172`, `CR 302`, `US-550 and Camino del Rio`) | [`website#260`](https://github.com/Colorado-Startups/website/pull/260) / [`PR #14`](https://github.com/Colorado-Startups/therma-mesa/pull/14) |
 | Core & Nearby Cities | Core: `Durango`, `Bayfield`, `Ignacio` · Nearby: `Pagosa Springs`, `Cortez`, `Mancos`, `Dolores`, `Telluride`, `Mountain Village`, `Silverton`, `Ouray`, `Ridgway`, `Rico` | [`data/cs-regions.json`](https://github.com/Colorado-Startups/therma-mesa/blob/main/data/cs-regions.json) |
-| 4-Way Tally | `2` Startups · `2` Investors · `0` Events · `4` Resources (`8` score, `2026-12-11`) | [`/data/cs-regions.json`](https://thermamesa.co/data/cs-regions.json) |
+| 4-Way Tally | `2` Startups · `3` Investors · `0` Events · `7` Resources (`12` score, `#6 of 6`, `2026-12-14`) · `1` Sponsor · `1` Mentor | [`cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) via shared `region/` |
 | MCP & Discovery | [`thermamesa.co/mcp`](https://thermamesa.co/mcp) (`10` read-only tools, `7` AI apps), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt` | [`site/src/mcp/server.ts`](https://github.com/Colorado-Startups/therma-mesa/blob/main/site/src/mcp/server.ts) |
 | Cost | `$0` extra spend | Free Cloudflare Worker |
 
