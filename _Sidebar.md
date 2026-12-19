@@ -5,7 +5,7 @@
 graph TD
   Home["Home"] --> Board["Project #26 (Roadmap)"]
   Board --> Issues["Issues (Bugs & Fixes)"]
-  Issues --> Site["thermacaldera.co (pending)"]
+  Issues --> Site["thermacaldera.co (live)"]
   Site --> Hub["coloradostartups.org"]
 ```
 
@@ -15,5 +15,5 @@ graph TD
 - [Project #26](https://github.com/orgs/Colorado-Startups/projects/26)
 - [Issues](https://github.com/Colorado-Startups/therma-caldera/issues)
 - [Repository](https://github.com/Colorado-Startups/therma-caldera)
-- [Legacy site (until cutover)](https://thermamesa.co)
+- [Live site](https://thermacaldera.co)
 - [Hub: coloradostartups.org](https://coloradostartups.org/regions/therma-caldera/)

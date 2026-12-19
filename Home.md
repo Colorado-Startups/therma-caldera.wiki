@@ -7,7 +7,7 @@
 flowchart LR
   COR["Durango, Bayfield, Ignacio<br/>Florida Mesa, San Juan Basin & Pagosa Springs"] --> WEB["Shared region/ build<br/>Colorado-Startups/website"]
   WEB --> HUB["coloradostartups.org/regions/therma-caldera/"]
-  WEB --> DOM["thermacaldera.co (pending CF Registrar)<br/>thermamesa.co live until cutover"]
+  WEB --> DOM["thermacaldera.co (HTTP/2 200, 10/10)<br/>thermamesa.co 301-redirected"]
   DOM --> RANK["7 Colorado Startups Regions<br/>98 sq mi (1.03x Silicon Valley)"]
 ```
 
@@ -18,7 +18,7 @@ flowchart LR
 | Metric | Value | Source |
 | --- | --- | --- |
 | Live Hub Page | [`coloradostartups.org/regions/therma-caldera/`](https://coloradostartups.org/regions/therma-caldera/) (`200 OK`; `/regions/therma-mesa/` 301-redirects here) | `Colorado-Startups/website` (`#343`) |
-| Standalone Domain | `https://thermacaldera.co` pending Cloudflare Registrar registration; `https://thermamesa.co` stays live until cutover, then 301-redirects keeping path and query | Brand Decision 140 |
+| Standalone Domain | [`https://thermacaldera.co`](https://thermacaldera.co) LIVE (`HTTP/2 200`, `10/10` surfaces, mail lockdown, DNSSEC pending); `thermamesa.co` 301-redirects here keeping path and query | Cloudflare Zone `7333b611` |
 | Footprint & Loop | `98 sq mi` (`1.03x` SV, `21.8 mi` span, `8` roads: `Florida Rd`, `CR 234`, `US-160`, `CR 526 and CR 523`, `CR 334`, `CO-151 and CO-172`, `CR 302`, `US-550 and Camino del Rio`) | [`data/therma-caldera-loop.geojson`](https://github.com/Colorado-Startups/therma-caldera/blob/main/data/therma-caldera-loop.geojson) |
 | Core & Nearby Cities | Core: `Durango`, `Bayfield`, `Ignacio`. Nearby: `Pagosa Springs`, `Cortez`, `Mancos`, `Dolores`, `Telluride`, `Mountain Village`, `Silverton`, `Ouray`, `Ridgway`, `Rico` | [`AGENTS.md`](https://github.com/Colorado-Startups/therma-caldera/blob/main/AGENTS.md) |
 | Visual System | Light-only Brand Prism Meadow (`#75E07C` fill, `#03791F` ink, `#E8F9E7` ground, `#001970` navy floor) | `Colorado-Startups/brand` |
@@ -40,7 +40,7 @@ Features and improvements live on [Project Board #26](https://github.com/orgs/Co
 
 | Order | Priority | Column | Card | Scope |
 | ---: | :---: | --- | --- | --- |
-| `1` | `P1` | `Next` | Domain Cutover | Cut over `thermacaldera.co` after Cloudflare Registrar registration and 301-redirect `thermamesa.co` |
+| `1` | `P1` | `Done` | Domain Cutover | `thermacaldera.co` live (`HTTP/2 200`, `10/10`) and `thermamesa.co` 301-redirected (`2026-12-19`) |
 | `2` | `P2` | `Next` | Directory Expansion | Add verified startups, labs, and community anchors across Durango, Bayfield, and Ignacio |
 | `3` | `P2` | `Next` | Corridor Map QA | Verify `98 sq mi` corridor landmarks and Durango, Bayfield, Ignacio map pins |
 | `4` | `P3` | `Ideas` | Upstream Counts | Add Southwest Colorado startup events and investor records upstream |
