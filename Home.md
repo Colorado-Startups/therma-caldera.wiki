@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/main/dist/crests/therma-caldera-512.png" alt="Therma Caldera crest: a sky brachiosaur" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/therma-caldera-512.png" alt="Therma Caldera crest: a sky brachiosaur" width="96">
 
 # Therma Caldera Wiki
 
@@ -21,7 +21,7 @@ flowchart LR
 | Standalone Domain | [`https://thermacaldera.co`](https://thermacaldera.co) LIVE (`HTTP/2 200`, `10/10` surfaces, mail lockdown, DNSSEC pending); `thermamesa.co` 301-redirects here keeping path and query | Cloudflare Zone `7333b611` |
 | Footprint & Loop | `98 sq mi` (`1.03x` SV, `21.8 mi` span, `8` roads: `Florida Rd`, `CR 234`, `US-160`, `CR 526 and CR 523`, `CR 334`, `CO-151 and CO-172`, `CR 302`, `US-550 and Camino del Rio`) | [`data/therma-caldera-loop.geojson`](https://github.com/Colorado-Startups/therma-caldera/blob/main/data/therma-caldera-loop.geojson) |
 | Core & Nearby Cities | Core: `Durango`, `Bayfield`, `Ignacio`. Nearby: `Pagosa Springs`, `Cortez`, `Mancos`, `Dolores`, `Telluride`, `Mountain Village`, `Silverton`, `Ouray`, `Ridgway`, `Rico` | [`AGENTS.md`](https://github.com/Colorado-Startups/therma-caldera/blob/main/AGENTS.md) |
-| Visual System | Light-only Brand Prism Meadow (`#75E07C` fill, `#03791F` ink, `#E8F9E7` ground, `#001970` navy floor) | `Colorado-Startups/brand` |
+| Visual System | Light-only Brand `v5.10.0` Prism Meadow (`#75E07C` fill, `#03791F` ink, `#E8F9E7` ground, `#001970` navy floor; Decision 147 Hero Agents) | `Colorado-Startups/brand@v5.10.0` |
 | Site & MCP Build | Shared `region/` build in `Colorado-Startups/website`; this repo exports `data/anchors.json` and `data/therma-caldera-loop.geojson` | Legacy `site/` retired (`#21`) |
 | Spend | `$0` extra spend | Free Cloudflare Worker |
 
@@ -46,4 +46,5 @@ Features and improvements live on [Project Board #26](https://github.com/orgs/Co
 | `4` | `P3` | `Ideas` | Upstream Counts | Add Southwest Colorado startup events and investor records upstream |
 | `5` | `P3` | `Ideas` | MCP Client Recipes | Expand `thermacaldera.co/mcp` client testing and founder prompt recipes |
 | `6` | `P1` | `Done` | [`PR #23`](https://github.com/Colorado-Startups/therma-caldera/pull/23) | Renamed `therma-mesa` to `therma-caldera` per Decision 140 |
+| `8` | `P1` | `Done` | [`PR #25`](https://github.com/Colorado-Startups/therma-caldera/pull/25) | Hero Agents rename & `brand@v5.10.0` crest pin (Decision 147, `therma-caldera-site` redeployed from `website@94fa1658`, `2026-12-24`) |
 | `7` | `P1` | `Done` | [`PR #21`](https://github.com/Colorado-Startups/therma-caldera/pull/21) & [`PR #22`](https://github.com/Colorado-Startups/therma-caldera/pull/22) | Retired legacy `site/` after shared `region/` cutover and synced `AGENTS.md` / `CLAUDE.md` |
